@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Add New Product</h1>
+
+    <div class="form">
+        <input type="text" id="name" placeholder="Product Name">
+        <input type="text" id="price" placeholder="Product Price">
+
+        <!-- Autocomplete Image URL System -->
+        <input type="text" id="img" placeholder="filename.png লিখুন (URL auto হবে)">
+        
+        <button id="addBtn">Add Product</button>
+    </div>
+
+    <h1>Product List</h1>
+    <div id="productList"></div>
+
+    <script type="module" src="admin.js"></script>
+</body>
+</html>
